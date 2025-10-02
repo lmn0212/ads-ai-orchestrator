@@ -1,0 +1,16 @@
+diff --git a/node_modules/google-ads-api/build/src/service.js b/node_modules/google-ads-api/build/src/service.js
+index e28e710..1adb47e 100644
+--- a/node_modules/google-ads-api/build/src/service.js
++++ b/node_modules/google-ads-api/build/src/service.js
+@@ -195,6 +195,11 @@ class Service {
+                     defaults: false,
+                 }));
+             }
+// 🆕 Patch: handle EU political ads field (Google Ads API)
+         if ("contains_eu_political_advertising" in entity) {
+  op.create.contains_eu_political_advertising =
+    entity.contains_eu_political_advertising;
+}
+             return op;
+         });
+         return ops;
